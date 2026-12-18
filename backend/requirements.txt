@@ -64,6 +64,6 @@ stevedore==5.5.0
 toml==0.10.2
 typing_extensions==4.15.0
 uritemplate==4.2.0
-urllib3==2.5.0
+urllib3==2.8.0
 virtualenv==20.35.1
 Pillow>=10.0.0
