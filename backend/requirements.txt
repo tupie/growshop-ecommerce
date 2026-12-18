@@ -48,7 +48,7 @@ py-serializable==2.1.0
 Pygments==2.19.2
 PyJWT==2.10.1
 pyparsing==3.2.5
-pytest==8.4.2
+pytest==9.0.3
 pytest-django==4.11.1
 python-decouple==3.8
 pytokens==0.1.10
